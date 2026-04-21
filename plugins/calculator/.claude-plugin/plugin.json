@@ -1,0 +1,8 @@
+{
+  "name": "calculator",
+  "description": "A calculator plugin for Claude Code that handles arithmetic, algebra, unit conversions, and financial math. Provides a /calculate command and a smart skill that activates when the user asks math questions.",
+  "author": {
+    "name": "Anthropic",
+    "email": "support@anthropic.com"
+  }
+}
