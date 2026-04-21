@@ -1,0 +1,8 @@
+{
+  "name": "ooter-scooter",
+  "description": "A fun, scooter-themed CLI chatbot powered by Claude with streaming responses and multi-turn conversation support.",
+  "author": {
+    "name": "Anthropic",
+    "email": "support@anthropic.com"
+  }
+}
